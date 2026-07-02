@@ -1,0 +1,17 @@
+package com.itinerarytravel.repository;
+
+import com.itinerarytravel.model.TravelDocument;
+import com.itinerarytravel.model.User;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.List;
+
+@Repository
+public interface TravelDocumentRepository
+        extends JpaRepository<TravelDocument,Long> {
+
+    List<TravelDocument> findByUser(
+            User user);
+
+}

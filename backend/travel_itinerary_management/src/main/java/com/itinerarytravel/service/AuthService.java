@@ -1,0 +1,9 @@
+package com.itinerarytravel.service;
+
+public interface AuthService {
+
+    String login(
+            String email,
+            String password);
+
+}
